@@ -54,18 +54,20 @@
             this.lblTotalPrice = new System.Windows.Forms.Label();
             this.lblWhereToEat = new System.Windows.Forms.Label();
             this.lblCrustType = new System.Windows.Forms.Label();
-            this.lblToppings = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.Label6 = new System.Windows.Forms.Label();
             this.Label7 = new System.Windows.Forms.Label();
             this.Label5 = new System.Windows.Forms.Label();
             this.Label3 = new System.Windows.Forms.Label();
             this.Label2 = new System.Windows.Forms.Label();
+            this.lblToppings = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.gbSize.SuspendLayout();
             this.gbCrust.SuspendLayout();
             this.gbToppings.SuspendLayout();
             this.gbWhereToEat.SuspendLayout();
             this.gbOrderSummary.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -73,7 +75,7 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Showcard Gothic", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label1.Location = new System.Drawing.Point(402, 49);
+            this.label1.Location = new System.Drawing.Point(494, 40);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(1127, 149);
             this.label1.TabIndex = 0;
@@ -389,15 +391,6 @@
             this.lblCrustType.TabIndex = 15;
             this.lblCrustType.Text = "Thin Crust";
             // 
-            // lblToppings
-            // 
-            this.lblToppings.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblToppings.Location = new System.Drawing.Point(105, 241);
-            this.lblToppings.Name = "lblToppings";
-            this.lblToppings.Size = new System.Drawing.Size(490, 136);
-            this.lblToppings.TabIndex = 14;
-            this.lblToppings.Text = "No Toppings.";
-            // 
             // label4
             // 
             this.label4.AutoSize = true;
@@ -451,19 +444,41 @@
             this.Label2.TabIndex = 0;
             this.Label2.Text = "Size:";
             // 
+            // lblToppings
+            // 
+            this.lblToppings.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblToppings.Location = new System.Drawing.Point(105, 241);
+            this.lblToppings.Name = "lblToppings";
+            this.lblToppings.Size = new System.Drawing.Size(490, 136);
+            this.lblToppings.TabIndex = 14;
+            this.lblToppings.Text = "No Toppings.";
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.pictureBox1.Image = global::PizzaOrderProject.Properties.Resources.Pizza_Tomato;
+            this.pictureBox1.Location = new System.Drawing.Point(26, 12);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(2113, 1056);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 9;
+            this.pictureBox1.TabStop = false;
+            // 
             // PizzaOrderForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(240F, 240F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.ClientSize = new System.Drawing.Size(2179, 1107);
+            this.Controls.Add(this.gbSize);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.gbOrderSummary);
             this.Controls.Add(this.btRestForm);
             this.Controls.Add(this.btOrderPizza);
             this.Controls.Add(this.gbWhereToEat);
             this.Controls.Add(this.gbToppings);
             this.Controls.Add(this.gbCrust);
-            this.Controls.Add(this.gbSize);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.pictureBox1);
             this.Font = new System.Drawing.Font("Tahoma", 8F);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "PizzaOrderForm";
@@ -479,6 +494,7 @@
             this.gbWhereToEat.PerformLayout();
             this.gbOrderSummary.ResumeLayout(false);
             this.gbOrderSummary.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -514,10 +530,11 @@
         private System.Windows.Forms.Label Label6;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label lblCrustType;
-        private System.Windows.Forms.Label lblToppings;
         private System.Windows.Forms.Label lblTotalPrice;
         private System.Windows.Forms.Label lblWhereToEat;
         private System.Windows.Forms.Label lblSize;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Label lblToppings;
     }
 }
 
