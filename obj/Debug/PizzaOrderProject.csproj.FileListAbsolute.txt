@@ -13,3 +13,4 @@ D:\Programming\Stage 2\Course 14 - C# Level 1\Projects\PizzaOrderProject\bin\Deb
 D:\Programming\Stage 2\Course 14 - C# Level 1\Projects\PizzaOrderProject\bin\Debug\PizzaOrderProject.application
 D:\Programming\Stage 2\Course 14 - C# Level 1\Projects\PizzaOrderProject\obj\Debug\PizzaOrderProject.exe.manifest
 D:\Programming\Stage 2\Course 14 - C# Level 1\Projects\PizzaOrderProject\obj\Debug\PizzaOrderProject.application
+D:\Programming\Stage 2\Course 14 - C# Level 1\Projects\PizzaOrderProject\obj\Debug\PizzaOrderProject.MainForm.resources

@@ -16,7 +16,7 @@ namespace PizzaOrderProject
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new PizzaOrderForm());
+            Application.Run(new MainForm());
         }
     }
 }

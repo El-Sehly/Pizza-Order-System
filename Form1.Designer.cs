@@ -54,13 +54,13 @@
             this.lblTotalPrice = new System.Windows.Forms.Label();
             this.lblWhereToEat = new System.Windows.Forms.Label();
             this.lblCrustType = new System.Windows.Forms.Label();
+            this.lblToppings = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.Label6 = new System.Windows.Forms.Label();
             this.Label7 = new System.Windows.Forms.Label();
             this.Label5 = new System.Windows.Forms.Label();
             this.Label3 = new System.Windows.Forms.Label();
             this.Label2 = new System.Windows.Forms.Label();
-            this.lblToppings = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.gbSize.SuspendLayout();
             this.gbCrust.SuspendLayout();
@@ -72,6 +72,7 @@
             // 
             // label1
             // 
+            this.label1.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Showcard Gothic", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
@@ -83,6 +84,7 @@
             // 
             // gbSize
             // 
+            this.gbSize.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.gbSize.Controls.Add(this.rbSizeLarge);
             this.gbSize.Controls.Add(this.rbSizeMedium);
             this.gbSize.Controls.Add(this.rbSizeSmall);
@@ -96,6 +98,9 @@
             // 
             // rbSizeLarge
             // 
+            this.rbSizeLarge.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.rbSizeLarge.AutoSize = true;
             this.rbSizeLarge.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rbSizeLarge.Location = new System.Drawing.Point(42, 220);
@@ -109,6 +114,9 @@
             // 
             // rbSizeMedium
             // 
+            this.rbSizeMedium.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.rbSizeMedium.AutoSize = true;
             this.rbSizeMedium.Checked = true;
             this.rbSizeMedium.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -124,6 +132,9 @@
             // 
             // rbSizeSmall
             // 
+            this.rbSizeSmall.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.rbSizeSmall.AutoSize = true;
             this.rbSizeSmall.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rbSizeSmall.Location = new System.Drawing.Point(42, 84);
@@ -137,6 +148,7 @@
             // 
             // gbCrust
             // 
+            this.gbCrust.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.gbCrust.Controls.Add(this.rbThickCrust);
             this.gbCrust.Controls.Add(this.rbThinCrust);
             this.gbCrust.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -149,6 +161,9 @@
             // 
             // rbThickCrust
             // 
+            this.rbThickCrust.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.rbThickCrust.AutoSize = true;
             this.rbThickCrust.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rbThickCrust.Location = new System.Drawing.Point(42, 152);
@@ -162,6 +177,9 @@
             // 
             // rbThinCrust
             // 
+            this.rbThinCrust.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.rbThinCrust.AutoSize = true;
             this.rbThinCrust.Checked = true;
             this.rbThinCrust.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -177,6 +195,9 @@
             // 
             // gbToppings
             // 
+            this.gbToppings.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.gbToppings.Controls.Add(this.chkGreenPapers);
             this.gbToppings.Controls.Add(this.chkOlives);
             this.gbToppings.Controls.Add(this.chkOnion);
@@ -193,6 +214,9 @@
             // 
             // chkGreenPapers
             // 
+            this.chkGreenPapers.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.chkGreenPapers.AutoSize = true;
             this.chkGreenPapers.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkGreenPapers.Location = new System.Drawing.Point(388, 241);
@@ -206,6 +230,9 @@
             // 
             // chkOlives
             // 
+            this.chkOlives.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.chkOlives.AutoSize = true;
             this.chkOlives.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkOlives.Location = new System.Drawing.Point(388, 157);
@@ -219,6 +246,9 @@
             // 
             // chkOnion
             // 
+            this.chkOnion.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.chkOnion.AutoSize = true;
             this.chkOnion.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkOnion.Location = new System.Drawing.Point(388, 73);
@@ -232,6 +262,9 @@
             // 
             // chkTomatos
             // 
+            this.chkTomatos.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.chkTomatos.AutoSize = true;
             this.chkTomatos.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkTomatos.Location = new System.Drawing.Point(40, 241);
@@ -245,6 +278,9 @@
             // 
             // chkMushrooms
             // 
+            this.chkMushrooms.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.chkMushrooms.AutoSize = true;
             this.chkMushrooms.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkMushrooms.Location = new System.Drawing.Point(40, 157);
@@ -258,6 +294,9 @@
             // 
             // chkExtraChesse
             // 
+            this.chkExtraChesse.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.chkExtraChesse.AutoSize = true;
             this.chkExtraChesse.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkExtraChesse.Location = new System.Drawing.Point(40, 73);
@@ -271,6 +310,9 @@
             // 
             // gbWhereToEat
             // 
+            this.gbWhereToEat.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.gbWhereToEat.Controls.Add(this.rbTakeOut);
             this.gbWhereToEat.Controls.Add(this.rbEatIn);
             this.gbWhereToEat.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -283,6 +325,9 @@
             // 
             // rbTakeOut
             // 
+            this.rbTakeOut.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.rbTakeOut.AutoSize = true;
             this.rbTakeOut.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.rbTakeOut.Location = new System.Drawing.Point(375, 84);
@@ -295,6 +340,9 @@
             // 
             // rbEatIn
             // 
+            this.rbEatIn.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.rbEatIn.AutoSize = true;
             this.rbEatIn.Checked = true;
             this.rbEatIn.Font = new System.Drawing.Font("Tahoma", 9.900001F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -309,6 +357,7 @@
             // 
             // btOrderPizza
             // 
+            this.btOrderPizza.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.btOrderPizza.Font = new System.Drawing.Font("Segoe Print", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btOrderPizza.Location = new System.Drawing.Point(561, 906);
             this.btOrderPizza.Name = "btOrderPizza";
@@ -320,17 +369,19 @@
             // 
             // btRestForm
             // 
+            this.btRestForm.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.btRestForm.Font = new System.Drawing.Font("Segoe Print", 9F);
             this.btRestForm.Location = new System.Drawing.Point(1036, 906);
             this.btRestForm.Name = "btRestForm";
             this.btRestForm.Size = new System.Drawing.Size(228, 88);
             this.btRestForm.TabIndex = 7;
-            this.btRestForm.Text = "Rest Form";
+            this.btRestForm.Text = "Reset Form";
             this.btRestForm.UseVisualStyleBackColor = true;
             this.btRestForm.Click += new System.EventHandler(this.btRestForm_Click);
             // 
             // gbOrderSummary
             // 
+            this.gbOrderSummary.Anchor = System.Windows.Forms.AnchorStyles.Right;
             this.gbOrderSummary.Controls.Add(this.lblSize);
             this.gbOrderSummary.Controls.Add(this.lblTotalPrice);
             this.gbOrderSummary.Controls.Add(this.lblWhereToEat);
@@ -352,6 +403,9 @@
             // 
             // lblSize
             // 
+            this.lblSize.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.lblSize.AutoSize = true;
             this.lblSize.Font = new System.Drawing.Font("Tahoma", 11.1F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblSize.Location = new System.Drawing.Point(143, 87);
@@ -362,6 +416,9 @@
             // 
             // lblTotalPrice
             // 
+            this.lblTotalPrice.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.lblTotalPrice.AutoSize = true;
             this.lblTotalPrice.Font = new System.Drawing.Font("Snap ITC", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotalPrice.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
@@ -373,6 +430,9 @@
             // 
             // lblWhereToEat
             // 
+            this.lblWhereToEat.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.lblWhereToEat.AutoSize = true;
             this.lblWhereToEat.Font = new System.Drawing.Font("Tahoma", 11.1F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblWhereToEat.Location = new System.Drawing.Point(321, 503);
@@ -383,6 +443,9 @@
             // 
             // lblCrustType
             // 
+            this.lblCrustType.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.lblCrustType.AutoSize = true;
             this.lblCrustType.Font = new System.Drawing.Font("Tahoma", 11.1F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCrustType.Location = new System.Drawing.Point(304, 380);
@@ -391,8 +454,23 @@
             this.lblCrustType.TabIndex = 15;
             this.lblCrustType.Text = "Thin Crust";
             // 
+            // lblToppings
+            // 
+            this.lblToppings.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblToppings.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblToppings.Location = new System.Drawing.Point(105, 241);
+            this.lblToppings.Name = "lblToppings";
+            this.lblToppings.Size = new System.Drawing.Size(490, 136);
+            this.lblToppings.TabIndex = 14;
+            this.lblToppings.Text = "No Toppings.";
+            // 
             // label4
             // 
+            this.label4.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(268, 351);
             this.label4.Name = "label4";
@@ -401,6 +479,9 @@
             // 
             // Label6
             // 
+            this.Label6.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.Label6.AutoSize = true;
             this.Label6.Location = new System.Drawing.Point(20, 453);
             this.Label6.Name = "Label6";
@@ -410,6 +491,9 @@
             // 
             // Label7
             // 
+            this.Label7.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.Label7.AutoSize = true;
             this.Label7.Location = new System.Drawing.Point(6, 564);
             this.Label7.Name = "Label7";
@@ -419,6 +503,9 @@
             // 
             // Label5
             // 
+            this.Label5.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.Label5.AutoSize = true;
             this.Label5.Location = new System.Drawing.Point(20, 377);
             this.Label5.Name = "Label5";
@@ -428,6 +515,9 @@
             // 
             // Label3
             // 
+            this.Label3.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.Label3.AutoSize = true;
             this.Label3.Location = new System.Drawing.Point(20, 190);
             this.Label3.Name = "Label3";
@@ -437,6 +527,9 @@
             // 
             // Label2
             // 
+            this.Label2.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.Label2.AutoSize = true;
             this.Label2.Location = new System.Drawing.Point(20, 84);
             this.Label2.Name = "Label2";
@@ -444,22 +537,14 @@
             this.Label2.TabIndex = 0;
             this.Label2.Text = "Size:";
             // 
-            // lblToppings
-            // 
-            this.lblToppings.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblToppings.Location = new System.Drawing.Point(105, 241);
-            this.lblToppings.Name = "lblToppings";
-            this.lblToppings.Size = new System.Drawing.Size(490, 136);
-            this.lblToppings.TabIndex = 14;
-            this.lblToppings.Text = "No Toppings.";
-            // 
             // pictureBox1
             // 
             this.pictureBox1.BackColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pictureBox1.Image = global::PizzaOrderProject.Properties.Resources.Pizza_Tomato;
-            this.pictureBox1.Location = new System.Drawing.Point(26, 12);
+            this.pictureBox1.Location = new System.Drawing.Point(0, 0);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(2113, 1056);
+            this.pictureBox1.Size = new System.Drawing.Size(2179, 1107);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 9;
             this.pictureBox1.TabStop = false;
